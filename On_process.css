@@ -1,0 +1,23 @@
+img{
+ margin: 0px;
+ padding: 0px;
+position: relative;
+margin-top: 5%;
+
+}
+
+body{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+h1{
+    color: rgb(41, 41, 41);
+    position: absolute;
+    top: -5%;
+    left: 5%;
+    font-size: 5rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+}

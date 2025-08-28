@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(127, 165, 59);
+}
+
+h1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: whitesmoke;
+    font-size: 4rem;
+    text-shadow: 1.5px 1.5px 1px black;
+    margin-left: 1%;
+    margin: 1% 0px 0px 1%;
+}
+
+h3 , h2{
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: whitesmoke;
+    font-size: 2rem;
+    text-shadow: 1.5px 1.5px 1px black;
+    text-decoration: underline;
+    margin: 1% 0px 0px 1%;
+    
+}
+
+
+form{
+    padding:20px 0 0 70px;
+    margin-left: 10%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: whitesmoke;
+    font-size: 30px;
+    text-shadow: 1.5px 1.5px 1px black;
+
+}
+    
+    input{}
+    form select,form input,form textarea {
+    margin:8px 0;
+    margin-left: 15%;
+    width: 230px;
+    height: 30px;
+    }
+
+    
